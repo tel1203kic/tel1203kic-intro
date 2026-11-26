@@ -17,7 +17,7 @@ function setLanguage(language) {
   localStorage.setItem("preferred-language", language);
   document.title = isEnglish
     ? "Teruaki Yokoyama | Educator & Program Director"
-    : "Teruaki Yokoyama | 横山照明";
+    : "Teruaki Yokoyama | 横山輝明";
 }
 
 toggle.addEventListener("click", () => {
